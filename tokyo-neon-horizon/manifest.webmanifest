@@ -1,0 +1,12 @@
+{
+  "name": "TOKYO // NEON HORIZON",
+  "short_name": "NEON HORIZON",
+  "description": "Mobile-first 3D neon Tokyo exploration prototype",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#050713",
+  "theme_color": "#050713",
+  "icons": []
+}
