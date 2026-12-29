@@ -37,3 +37,12 @@ Designed with a low draw-call/low-poly direction for Android phones with 4 GB RA
 - Offline note: the first successful visit still needs internet because Three.js is imported from jsDelivr. After that module has been cached by the service worker, repeat launches may work offline. Clear browser storage or a failed first load can require internet again.
 - This remains an evolving prototype, not a finished open-world game. There is no tested collision system, mission campaign, NPC AI, save system, voice/audio, or production character rig yet.
 - The project has not been device-tested in this environment. GitHub repository visibility is controlled at repository level; the game folder itself cannot be made private while its parent repository remains public.
+
+
+## Gameplay systems added
+- A five-fragment 3D signal-recovery objective placed along the street.
+- Collectible fragments rotate and pulse; proximity collection updates the HUD progress bar and mission text.
+- The gateway objective only completes after all five fragments have been recovered.
+- Added a pause/resume control and keyboard movement support alongside the touch joystick and jump/run controls.
+- Fixed the input handling so releasing keyboard keys does not leave movement stuck.
+- These systems are prototype gameplay logic. There is still no full collision/physics engine, traffic simulation, NPC AI, save progression, voiced dialogue, or production character animation.
