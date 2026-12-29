@@ -46,3 +46,12 @@ Designed with a low draw-call/low-poly direction for Android phones with 4 GB RA
 - Added a pause/resume control and keyboard movement support alongside the touch joystick and jump/run controls.
 - Fixed the input handling so releasing keyboard keys does not leave movement stuck.
 - These systems are prototype gameplay logic. There is still no full collision/physics engine, traffic simulation, NPC AI, save progression, voiced dialogue, or production character animation.
+
+
+## Latest gameplay and environment pass
+- Added three in-world neon signboards and a small street bench/vending-machine prop set.
+- Added sprint energy: sprint drains the meter, while walking or standing restores it.
+- Added simple parked-car blocking so the player cannot walk straight through the two displayed vehicles.
+- Added local browser save data for recovered signal fragments and mission completion. Save data is stored on the device/browser and is not synced to GitHub or other devices.
+- Fixed an escaped newline in the module script introduced during patching.
+- Still a lightweight prototype: vehicle blocking is simple box-distance logic; no driving, traffic, NPCs, interiors, full physics, combat, or production-quality character model/animation are implemented.
