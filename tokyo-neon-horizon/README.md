@@ -28,3 +28,12 @@ Designed with a low draw-call/low-poly direction for Android phones with 4 GB RA
 - Do not add Nissan vehicles.
 - Do not use Meshy or any credit-consuming asset generator.
 - Keep the game source isolated under `tokyo-neon-horizon/`.
+
+
+## Latest implementation update
+- Added two fictional parked street vehicles with wheels, glass and neon lamps (no Nissan branding or models).
+- Added repeated street lamps and point lights to give the road more depth at night.
+- Added a web-app manifest and a service worker that caches the app shell and attempts to cache the Three.js module.
+- Offline note: the first successful visit still needs internet because Three.js is imported from jsDelivr. After that module has been cached by the service worker, repeat launches may work offline. Clear browser storage or a failed first load can require internet again.
+- This remains an evolving prototype, not a finished open-world game. There is no tested collision system, mission campaign, NPC AI, save system, voice/audio, or production character rig yet.
+- The project has not been device-tested in this environment. GitHub repository visibility is controlled at repository level; the game folder itself cannot be made private while its parent repository remains public.
